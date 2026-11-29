@@ -4,6 +4,8 @@ A browser game where you try to guess a secret number between 1 and 100 in 10 at
 
 **[Play it live](https://nazaninsalehfar.github.io/number-guessing-game/)**
 
+![Number Guessing Game screenshot](./screenshots/game.png)
+
 ## Features
 
 - Random secret number from 1 to 100 on every round
